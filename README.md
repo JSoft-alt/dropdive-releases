@@ -8,10 +8,10 @@ This page has only the downloads. The source code isn't published here.
 
 | System | Download | Needs |
 |---|---|---|
-| **Mac** | [Parachute-C-mac.zip](https://github.com/JSoft-alt/parachute-releases/releases/latest/download/Parachute-C-mac.zip) | Apple Silicon (M1 or later), macOS 14 or later |
+| **Mac** | [Parachute-C-mac.zip](https://github.com/JSoft-alt/dropdive-releases/releases/latest/download/Parachute-C-mac.zip) | Apple Silicon (M1 or later), macOS 14 or later |
 | **Windows** | Coming soon | Windows 10/11 x64, NVIDIA GPU recommended |
 
-The file keeps its old name so that earlier versions can update themselves. All versions and release notes are on the [Releases page](https://github.com/JSoft-alt/parachute-releases/releases).
+The file keeps its old name so that earlier versions can update themselves. All versions and release notes are on the [Releases page](https://github.com/JSoft-alt/dropdive-releases/releases).
 
 ## Install on Mac
 
