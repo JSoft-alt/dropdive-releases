@@ -1,0 +1,22 @@
+{
+ "tag_name": "v0.6.22",
+ "html_url": "https://github.com/JSoft-alt/dropdive-releases/releases/tag/v0.6.22",
+ "body": "**Updates for each system**\n- The Mac and the Windows app now look at their own version file, so a new version for one can come out without waiting for the other.\n\nThis version is for Mac. Windows stays on 0.6.15.",
+ "assets": [
+  {
+   "name": "DropDive-mac.zip",
+   "size": 6724785,
+   "browser_download_url": "https://github.com/JSoft-alt/dropdive-releases/releases/download/v0.6.22/DropDive-mac.zip"
+  },
+  {
+   "name": "DropDive-mac.zip.sha256",
+   "size": 83,
+   "browser_download_url": "https://github.com/JSoft-alt/dropdive-releases/releases/download/v0.6.22/DropDive-mac.zip.sha256"
+  },
+  {
+   "name": "Parachute-C-mac.zip",
+   "size": 6724785,
+   "browser_download_url": "https://github.com/JSoft-alt/dropdive-releases/releases/download/v0.6.22/Parachute-C-mac.zip"
+  }
+ ]
+}
