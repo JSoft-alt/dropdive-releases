@@ -8,7 +8,7 @@ This page has only the downloads. The source code isn't published here.
 
 | System | Download | Needs |
 |---|---|---|
-| **Mac** | [DropDive-mac.zip](https://github.com/JSoft-alt/dropdive-releases/releases/download/v0.6.22/DropDive-mac.zip) | Apple Silicon (M1 or later), macOS 14 or later |
+| **Mac** | [DropDive-mac.zip](https://github.com/JSoft-alt/dropdive-releases/releases/download/v0.7.1/DropDive-mac.zip) | Apple Silicon (M1 or later), macOS 14 or later |
 | **Windows** | [DropDive-windows.zip](https://github.com/JSoft-alt/dropdive-releases/releases/download/v0.6.15/DropDive-windows.zip) | Windows 10/11 x64, NVIDIA GPU recommended for local models |
 
 All versions and release notes are on the [Releases page](https://github.com/JSoft-alt/dropdive-releases/releases).

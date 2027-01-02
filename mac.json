@@ -1,22 +1,22 @@
 {
- "tag_name": "v0.6.22",
- "html_url": "https://github.com/JSoft-alt/dropdive-releases/releases/tag/v0.6.22",
- "body": "**Updates for each system**\n- The Mac and the Windows app now look at their own version file, so a new version for one can come out without waiting for the other.\n\nThis version is for Mac. Windows stays on 0.6.15.",
+ "tag_name": "v0.7.1",
+ "html_url": "https://github.com/JSoft-alt/dropdive-releases/releases/tag/v0.7.1",
+ "body": "DropDive 0.7.1 is a big update, and still a beta.\n\nNew:\n- **Plain requests happen at once.** \"Open Safari\", \"turn it up\" or \"close all the tabs in this window\" are done as soon as you pause.\n- **It stays where you are.** What you ask goes to the app and window you're using, private windows included.\n- **Notes.** Press ⌃⌥N and talk. Your note is tidied up and kept as a text file, in DropDive Notes or your Obsidian vault. What you said word for word is kept too.\n- **Meetings.** It writes down who said what and sums it up at the end. You can pause it. To hear the others it needs the screen recording permission.\n- **Write with your voice.** Press ⌃⌥D in any text field. With text selected, say \"make it shorter\".\n- **Videos.** Ask what a YouTube video says without watching it.\n- **Research.** It looks in many places, reads the best finds and tells you where each thing comes from.\n- **Claude Code and Codex.** Hand them work by voice and ask how far they are.\n- **A faster pointer and a new look.**\n\nBetter:\n- When you say no, that's the end of it. It doesn't ask again another way.\n- It tells you the answer it found, and says so when it doesn't know.\n- It stops when the work is done.\n\nNot tried enough yet: meetings in real calls, and work handed to Claude Code or Codex.\n\n---\n\nOn a Mac, use \"Check for updates\" in DropDive, or download DropDive-mac.zip below.",
  "assets": [
   {
    "name": "DropDive-mac.zip",
-   "size": 6724785,
-   "browser_download_url": "https://github.com/JSoft-alt/dropdive-releases/releases/download/v0.6.22/DropDive-mac.zip"
+   "size": 7308799,
+   "browser_download_url": "https://github.com/JSoft-alt/dropdive-releases/releases/download/v0.7.1/DropDive-mac.zip"
   },
   {
    "name": "DropDive-mac.zip.sha256",
    "size": 83,
-   "browser_download_url": "https://github.com/JSoft-alt/dropdive-releases/releases/download/v0.6.22/DropDive-mac.zip.sha256"
+   "browser_download_url": "https://github.com/JSoft-alt/dropdive-releases/releases/download/v0.7.1/DropDive-mac.zip.sha256"
   },
   {
    "name": "Parachute-C-mac.zip",
-   "size": 6724785,
-   "browser_download_url": "https://github.com/JSoft-alt/dropdive-releases/releases/download/v0.6.22/Parachute-C-mac.zip"
+   "size": 7308799,
+   "browser_download_url": "https://github.com/JSoft-alt/dropdive-releases/releases/download/v0.7.1/Parachute-C-mac.zip"
   }
  ]
 }
